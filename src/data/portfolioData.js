@@ -425,28 +425,11 @@ export const certificationsData = [
  */
 export const achievementsData = [
   {
-    id: "achieve-1",
-    title: "NUST Student Innovation, Hackathon Participant]",
-    date: "2026",
-    category: "Hackathon & Innovation",
-    description: "Collaborated on designing and developing a software prototype solving community challenges under time constraints.",
-    isPlaceholder: true
-  },
-  {
-    id: "achieve-2",
-    title: "Academic Excellence Award — Object-Oriented Programming & Database Systems",
-    date: "2026",
-    category: "Academic",
-    description: "Recognized for high-standard coursework in Database Systems and Object-Oriented Programming.",
-    isPlaceholder: true
-  },
-  {
     id: "achieve-3",
-    title: "Tech Community Engagement — Peer Mentorship / Student Society",
+    title: "Tech Community Engagement",
     date: "2026",
     category: "Community & Leadership",
-    description: "Active member of campus computing society, participating in collaborative coding sessions and technology workshops.",
-    isPlaceholder: false
+    description: "Active member of campus computing society, participating in collaborative coding sessions and technology workshops."
   }
 ];
 
@@ -460,7 +443,6 @@ export const navLinks = [
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
   { label: "Education", href: "#education" },
-  //{ label: "Certifications", href: "#certifications" },
   { label: "Achievements", href: "#achievements" },
   { label: "Contact", href: "#contact" }
 ];

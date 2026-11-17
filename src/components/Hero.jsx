@@ -6,8 +6,6 @@ import {
 import { personalInfo } from '../data/portfolioData';
 
 export default function Hero({ onDownloadCvClick, onContactClick }) {
-  const isNamePlaceholder = personalInfo.fullName.includes('[');
-
   return (
     <section 
       id="hero" 
@@ -199,12 +197,6 @@ export default function Hero({ onDownloadCvClick, onContactClick }) {
                       <GraduationCap size={54} color="#ffffff" />
                     </div>
 
-                    <div style={{ fontWeight: '700', fontSize: '1.15rem', color: '#ffffff', marginBottom: '0.25rem' }}>
-                      Profile Photo Placeholder
-                    </div>
-                    <p style={{ fontSize: '0.785rem', color: '#94a3b8', lineHeight: '1.4' }}>
-                      Add <code className="code-pill">profile.jpg</code> in <code className="code-pill">/public/</code> and set <code className="code-pill">useCustomImage: true</code> in <code className="code-pill">portfolioData.js</code>
-                    </p>
                   </div>
                 )}
 

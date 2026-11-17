@@ -188,12 +188,6 @@ export default function Projects({ onPlaceholderClick }) {
           ))}
         </div>
 
-        {/* Edit notice for student */}
-        <div style={{ textAlign: 'center' }}>
-          <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>
-            All project descriptions, repositories, and Render URLs can be updated in <code className="code-pill">src/data/portfolioData.js</code>.
-          </p>
-        </div>
       </div>
 
       {/* Project Specs Modal */}

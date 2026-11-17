@@ -1,8 +1,5 @@
 import React from 'react';
-import { 
-  GraduationCap, Calendar, MapPin, Award, 
-  BookOpen, CheckCircle2, AlertCircle, FileSpreadsheet 
-} from 'lucide-react';
+import { GraduationCap, Calendar } from 'lucide-react';
 import { educationData } from '../data/portfolioData';
 
 export default function Education() {
@@ -26,7 +23,7 @@ export default function Education() {
             Education & <span className="gradient-text">Qualifications</span>
           </h2>
           <p className="section-desc">
-            Formal academic background spanning university degree studies in Informatics to secondary and high school qualifications in Zimbabwe.
+            Current undergraduate studies in Informatics at the National University of Science and Technology.
           </p>
         </div>
 
@@ -52,7 +49,7 @@ export default function Education() {
             }}
           />
 
-          {educationData.map((edu, index) => (
+          {educationData.filter((edu) => !edu.isPlaceholder).map((edu) => (
             <div 
               key={edu.id}
               style={{
@@ -192,26 +189,6 @@ export default function Education() {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* Guidance notice */}
-        <div 
-          style={{
-            background: 'rgba(245, 158, 11, 0.05)',
-            border: '1px dashed rgba(245, 158, 11, 0.3)',
-            borderRadius: '0.75rem',
-            padding: '1rem 1.5rem',
-            maxWidth: '850px',
-            margin: '0 auto',
-            display: 'flex',
-            alignItems: 'center',
-            gap: '0.75rem',
-            fontSize: '0.85rem',
-            color: 'var(--text-secondary)'
-          }}
-        >
-          <FileSpreadsheet size={20} color="#f59e0b" style={{ flexShrink: 0 }} />
-          
         </div>
 
       </div>

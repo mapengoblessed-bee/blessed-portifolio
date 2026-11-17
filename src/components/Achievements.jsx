@@ -1,5 +1,5 @@
 import React from 'react';
-import { Trophy, Star, Sparkles, Calendar, Tag, Edit3 } from 'lucide-react';
+import { Trophy } from 'lucide-react';
 import { achievementsData } from '../data/portfolioData';
 
 export default function Achievements() {
@@ -23,7 +23,7 @@ export default function Achievements() {
             Key <span className="gradient-text">Achievements</span>
           </h2>
           <p className="section-desc">
-            Academic milestones, hackathon participation, project showcases, and student community involvement.
+            Academic and community involvement.
           </p>
         </div>
 
@@ -36,7 +36,7 @@ export default function Achievements() {
             marginBottom: '3rem'
           }}
         >
-          {achievementsData.map((item) => (
+          {achievementsData.filter((item) => !item.isPlaceholder).map((item) => (
             <div 
               key={item.id}
               className="glass-card"
@@ -67,9 +67,6 @@ export default function Achievements() {
                     <Trophy size={20} />
                   </div>
 
-                  <span className="badge badge-placeholder">
-                    Placeholder Entry
-                  </span>
                 </div>
 
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem' }}>
@@ -93,23 +90,6 @@ export default function Achievements() {
           
             </div>
           ))}
-        </div>
-
-        {/* Guidance Notice */}
-        <div 
-          style={{
-            background: 'rgba(245, 158, 11, 0.05)',
-            border: '1px dashed rgba(245, 158, 11, 0.3)',
-            borderRadius: '0.75rem',
-            padding: '1.25rem 1.5rem',
-            maxWidth: '850px',
-            margin: '0 auto',
-            display: 'flex',
-            alignItems: 'center',
-            gap: '1rem'
-          }}
-        >
-          <Edit3 size={22} color="#f59e0b" style={{ flexShrink: 0 }} />
         </div>
 
       </div>

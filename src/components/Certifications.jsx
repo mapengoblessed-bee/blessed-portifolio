@@ -1,5 +1,5 @@
 import React from 'react';
-import { Award, ExternalLink, Calendar, CheckCircle, ShieldCheck, Sparkles } from 'lucide-react';
+import { Award, ExternalLink, Calendar, CheckCircle, ShieldCheck } from 'lucide-react';
 import { certificationsData } from '../data/portfolioData';
 import { handleSafeLink } from '../utils/linkHelper';
 
@@ -112,27 +112,6 @@ export default function Certifications({ onPlaceholderClick }) {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* Student Advice Callout */}
-        <div 
-          style={{
-            background: 'linear-gradient(135deg, rgba(6, 182, 212, 0.05) 0%, rgba(59, 130, 246, 0.05) 100%)',
-            border: '1px solid var(--border-color)',
-            borderRadius: '0.75rem',
-            padding: '1.25rem 1.75rem',
-            maxWidth: '900px',
-            margin: '0 auto',
-            display: 'flex',
-            alignItems: 'center',
-            gap: '1rem'
-          }}
-        >
-          <Sparkles size={24} color="var(--accent-cyan)" style={{ flexShrink: 0 }} />
-          <div style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', lineHeight: '1.5' }}>
-            <strong style={{ color: 'var(--text-primary)' }}>Personalized Certification Tip: </strong>
-            To add your verified certificates, open <code className="code-pill">src/data/portfolioData.js</code> and update <code className="code-pill">certificationsData</code> with your real course titles, certificate issuing bodies (e.g., Cisco, CS50, freeCodeCamp, Coursera), and verification URLs.
-          </div>
         </div>
 
       </div>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { X, FileText, Download, CheckCircle2, Code2, AlertCircle } from 'lucide-react';
+import { X, FileText, Download } from 'lucide-react';
 import { personalInfo } from '../data/portfolioData';
 
 export default function CvModal({ isOpen, onClose }) {
@@ -70,28 +70,6 @@ export default function CvModal({ isOpen, onClose }) {
         <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginBottom: '1.25rem', lineHeight: '1.6' }}>
           Download the latest academic CV formatted for industrial attachment supervisors, recruiters, and engineering managers.
         </p>
-
-        {/* Quick Instructions for the Student */}
-        <div 
-          style={{
-            background: 'var(--bg-input)',
-            border: '1px solid var(--border-color)',
-            borderRadius: '0.5rem',
-            padding: '1rem',
-            marginBottom: '1.5rem',
-            fontSize: '0.85rem'
-          }}
-        >
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontWeight: '600', color: 'var(--text-primary)', marginBottom: '0.4rem' }}>
-            <Code2 size={16} color="var(--accent-cyan)" />
-            <span>How to supply your authentic PDF CV:</span>
-          </div>
-          <ol style={{ paddingLeft: '1.25rem', color: 'var(--text-secondary)', lineHeight: '1.6' }}>
-            <li>Export your completed CV as a PDF named <code className="code-pill">cv.pdf</code>.</li>
-            <li>Copy <code className="code-pill">cv.pdf</code> into the <code className="code-pill">public/</code> directory.</li>
-            <li>Clicking "Download CV" will now immediately serve your authentic document!</li>
-          </ol>
-        </div>
 
         {/* Action Buttons */}
         <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.75rem' }}>

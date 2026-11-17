@@ -5,7 +5,6 @@ import About from './components/About';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Education from './components/Education';
-// import Certifications from './components/Certifications';
 import Achievements from './components/Achievements';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -15,24 +14,21 @@ import CvModal from './components/CvModal';
 export default function App() {
   const [noticeModal, setNoticeModal] = useState({
     isOpen: false,
-    text: '',
     title: ''
   });
 
   const [cvModalOpen, setCvModalOpen] = useState(false);
 
-  const handlePlaceholderClick = (url, title) => {
+  const handlePlaceholderClick = (_url, title) => {
     setNoticeModal({
       isOpen: true,
-      text: url,
-      title: title || 'Placeholder Link'
+      title: title || 'Link unavailable'
     });
   };
 
   const handleCloseNoticeModal = () => {
     setNoticeModal({
       isOpen: false,
-      text: '',
       title: ''
     });
   };
@@ -51,7 +47,6 @@ export default function App() {
         <Skills />
         <Projects onPlaceholderClick={handlePlaceholderClick} />
         <Education />
-        {/* <Certifications onPlaceholderClick={handlePlaceholderClick} /> */}
         <Achievements />
         <Contact onPlaceholderClick={handlePlaceholderClick} />
       </main>
@@ -62,7 +57,6 @@ export default function App() {
       {/* Informative Placeholder Notice Dialog */}
       <LinkNoticeModal
         isOpen={noticeModal.isOpen}
-        placeholderText={noticeModal.text}
         title={noticeModal.title}
         onClose={handleCloseNoticeModal}
       />
