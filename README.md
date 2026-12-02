@@ -8,7 +8,7 @@ Built with **React**, **Vite**, **Lucide Icons**, and clean modern CSS, this fro
 
 ## 🌟 Key Features
 
-- **Dark Navy / Charcoal Theme with Cyan & Blue Accents**: High-contrast, premium aesthetic tailored for software engineering and systems analysis.
+- **Dark Navy - Charcoal Theme with Cyan & Blue Accents**: High-contrast, premium aesthetic tailored for software engineering and systems analysis.
 - **Accessible Light / Dark Mode Toggle**: Smooth theme switching persisted in `localStorage`.
 - **Single-File Data Configuration**: All personal information, academic grades, skills, project links, certificates, and achievements are stored in `src/data/portfolioData.js` for effortless editing.
 - **Featured Software Projects**:
@@ -16,11 +16,11 @@ Built with **React**, **Vite**, **Lucide Icons**, and clean modern CSS, this fro
   - **Bulawayo Smart Traffic Monitoring System (BSTMS)**: Civic dashboard monitoring simulated traffic conditions across 4 Bulawayo arterial roads (JMN Nkomo St, Khami Rd, Plumtree Rd, Luveve Rd).
   - **Logistics Route Optimisation System**: Algorithmic intra-city delivery dispatch efficiency prototype (heuristic TSP & fuel savings).
   - **Raindrop Technologies**: Enterprise technology portal built with Flask, SQLite, and responsive corporate UI.
-- **Academic Qualifications Timeline**: National University of Science and Technology (NUST) B.Sc. (Hons) Informatics, alongside editable A-Level and O-Level subject-and-grade listings.
+- **Academic Qualifications Timeline**: National University of Science and Technology (NUST) B.Sc. (Hons) Informatics, alongside A-Level and O-Level subject-and-grade listings.
 - **Honest Skill Proficiency Standards**: Distinguishes between proficient coursework tools and active in-progress competencies (e.g. PostgreSQL, React).
 - **Working Contact Section & Inquiry Drafter**: Interactive mail client drafter generating direct `mailto:` links with prefilled templates for attachment interviews and project reviews (no fake backend forms).
 - **Safe Placeholder Notice System**: Clicking unconfigured placeholder links opens an instructional dialog explaining how to add your live link in `portfolioData.js`.
-- **Working CV Download**: Configured to serve `public/cv.pdf` directly.
+- **Working CV Download**: Configured to serve `public/Mapengo Blessed – Industrial Attachment CV.pdf` directly.
 
 ---
 

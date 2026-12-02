@@ -33,8 +33,8 @@ export const personalInfo = {
     github: "https://github.com/mapengoblessed-bee",
     linkedin: "https://linkedin.com/in/mapengoblessed",
     twitter: "https://twitter.com/mapengoblessed",
-    cvFileName: "cv.pdf",
-    cvDownloadPath: "/cv.pdf"
+    cvFileName: "Mapengo Blessed – Industrial Attachment CV.pdf",
+    cvDownloadPath: "/Mapengo Blessed – Industrial Attachment CV.pdf"
   },
 
   // Profile image settings

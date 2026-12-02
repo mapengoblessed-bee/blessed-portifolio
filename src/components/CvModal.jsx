@@ -83,7 +83,7 @@ export default function CvModal({ isOpen, onClose }) {
 
           <a 
             href={personalInfo.contact.cvDownloadPath} 
-            download="Industrial_Attachment_CV.pdf"
+            download={personalInfo.contact.cvFileName}
             className="btn btn-primary btn-sm"
             onClick={onClose}
           >
