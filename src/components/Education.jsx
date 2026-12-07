@@ -1,205 +1,35 @@
-import React from 'react';
-import { GraduationCap, Calendar } from 'lucide-react';
 import { educationData } from '../data/portfolioData';
 
 export default function Education() {
   return (
-    <section 
-      id="education" 
-      style={{
-        paddingTop: '5rem',
-        paddingBottom: '5rem',
-        position: 'relative'
-      }}
-    >
-      <div className="container">
-        {/* Section Header */}
-        <div className="section-header">
-          <div className="section-tag">
-            <GraduationCap size={14} />
-            <span>Academic Chronology</span>
-          </div>
-          <h2 className="section-title">
-            Education & <span className="gradient-text">Qualifications</span>
-          </h2>
-          <p className="section-desc">
-            Current undergraduate studies in Informatics at the National University of Science and Technology.
-          </p>
-        </div>
-
-        {/* Education Timeline */}
-        <div 
-          style={{
-            maxWidth: '850px',
-            margin: '0 auto',
-            position: 'relative',
-            paddingLeft: '2rem'
-          }}
-          className="timeline-container"
-        >
-          {/* Vertical connecting line */}
-          <div 
-            style={{
-              position: 'absolute',
-              top: '1rem',
-              bottom: '1rem',
-              left: '11px',
-              width: '2px',
-              background: 'linear-gradient(to bottom, var(--accent-cyan), var(--accent-blue), var(--border-color))'
-            }}
-          />
-
-          {educationData.filter((edu) => !edu.isPlaceholder).map((edu) => (
-            <div 
-              key={edu.id}
-              style={{
-                position: 'relative',
-                marginBottom: '2.5rem'
-              }}
-            >
-              {/* Timeline Node Dot */}
-              <div 
-                style={{
-                  position: 'absolute',
-                  left: '-2rem',
-                  top: '0.25rem',
-                  width: '24px',
-                  height: '24px',
-                  borderRadius: '50%',
-                  background: edu.isCurrent ? 'var(--accent-cyan)' : 'var(--bg-secondary)',
-                  border: '3px solid var(--accent-cyan)',
-                  boxShadow: edu.isCurrent ? '0 0 15px var(--accent-cyan)' : 'none',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  zIndex: 2
-                }}
-              >
-                {edu.isCurrent && (
-                  <div style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#fff' }} />
-                )}
-              </div>
-
-              {/* Education Card */}
-              <div 
-                className="glass-card"
-                style={{
-                  padding: '1.75rem',
-                  background: 'var(--bg-secondary)',
-                  border: edu.isCurrent ? '1px solid var(--accent-cyan)' : '1px solid var(--border-color)'
-                }}
-              >
-                {/* Header Row */}
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
-                  <div>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap', marginBottom: '0.25rem' }}>
-                      <span className={edu.isCurrent ? "badge badge-cyan" : "badge badge-purple"}>
-                        {edu.badge}
-                      </span>
-                      
-                    </div>
-
-                    <h3 style={{ fontSize: '1.25rem', color: 'var(--text-primary)' }}>
-                      {edu.qualification}
-                    </h3>
-
-                    <div style={{ fontSize: '0.95rem', fontWeight: '600', color: 'var(--accent-cyan)', marginTop: '0.2rem' }}>
-                      {edu.institution}
-                    </div>
-                  </div>
-
-                  {/* Period Badge */}
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.8rem', color: 'var(--text-muted)', background: 'var(--bg-input)', padding: '0.3rem 0.65rem', borderRadius: '0.375rem' }}>
-                    <Calendar size={13} />
-                    <span>{edu.period}</span>
-                  </div>
-                </div>
-
-                <p style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', marginBottom: '1.25rem' }}>
-                  {edu.description}
-                </p>
-
-                {/* For NUST: Key Modules */}
-                {edu.keyModules && (
-                  <div style={{ marginBottom: '1rem' }}>
-                    <div style={{ fontSize: '0.8rem', fontWeight: '600', textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--text-muted)', marginBottom: '0.65rem' }}>
-                      Relevant Informatics Modules & Coursework:
-                    </div>
-                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
-                      {edu.keyModules.map((mod, i) => (
-                        <span key={i} className="code-pill">
-                          {mod}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                )}
-
-                {/* For A-Level and O-Level: Subjects & Grades Table */}
-                {edu.subjectsAndGrades && (
-                  <div>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.5rem' }}>
-                      <div style={{ fontSize: '0.8rem', fontWeight: '600', textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--text-muted)' }}>
-                        Subjects & Results:
-                      </div>
-                      {edu.examinationBoard && (
-                        <span style={{ fontSize: '0.75rem', color: 'var(--accent-cyan)' }}>
-                          Board: {edu.examinationBoard}
-                        </span>
-                      )}
-                    </div>
-
-                    <div 
-                      style={{
-                        background: 'var(--bg-input)',
-                        borderRadius: '0.5rem',
-                        overflow: 'hidden',
-                        border: '1px solid var(--border-color)'
-                      }}
-                    >
-                      <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.825rem' }}>
-                        <thead>
-                          <tr style={{ background: 'rgba(255, 255, 255, 0.03)', borderBottom: '1px solid var(--border-color)', textAlign: 'left' }}>
-                            <th style={{ padding: '0.6rem 0.85rem', color: 'var(--text-muted)', fontWeight: '600' }}>Subject</th>
-                            <th style={{ padding: '0.6rem 0.85rem', color: 'var(--text-muted)', fontWeight: '600', width: '100px', textAlign: 'right' }}>Grade</th>
-                          </tr>
-                        </thead>
-                        <tbody>
-                          {edu.subjectsAndGrades.map((sub, i) => (
-                            <tr key={i} style={{ borderBottom: i < edu.subjectsAndGrades.length - 1 ? '1px solid var(--border-color)' : 'none' }}>
-                              <td style={{ padding: '0.5rem 0.85rem', color: 'var(--text-primary)' }}>
-                                {sub.subject}
-                              </td>
-                              <td style={{ padding: '0.5rem 0.85rem', textAlign: 'right', fontWeight: '600', color: sub.grade.includes('[') ? '#f59e0b' : 'var(--accent-cyan)' }}>
-                                {sub.grade}
-                              </td>
-                            </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
-                    
-                    {edu.note && (
-                      <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginTop: '0.5rem', fontStyle: 'italic' }}>
-                        * {edu.note}
-                      </div>
-                    )}
-                  </div>
-                )}
-              </div>
-            </div>
-          ))}
-        </div>
-
+    <section id="education" className="section split" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <div className="education-list">
+        {educationData.map(record => (
+          <article key={record.qualification}>
+            <p className="eyebrow">{record.period}</p>
+            <h3>{record.qualification}</h3>
+            <p>{record.institution}</p>
+            {record.stage && <p>{record.stage}</p>}
+            {record.modules && (
+              <details>
+                <summary>Selected modules</summary>
+                <ul>{record.modules.map(module => <li key={module}>{module}</li>)}</ul>
+              </details>
+            )}
+            {record.grades && (
+              <details>
+                <summary>{record.qualification} subject results</summary>
+                <dl className="grade-list">
+                  {Object.entries(record.grades).map(([subject, grade]) => (
+                    <div key={subject}><dt>{subject}</dt><dd>{grade}</dd></div>
+                  ))}
+                </dl>
+              </details>
+            )}
+          </article>
+        ))}
       </div>
-
-      <style>{`
-        @media (max-width: 600px) {
-          .timeline-container {
-            padding-left: 1.5rem !important;
-          }
-        }
-      `}</style>
     </section>
   );
 }
