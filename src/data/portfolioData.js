@@ -51,7 +51,7 @@ export const projectsData = [
     status: 'Academic prototype · SIA 2202',
     description: 'I built a dashboard that shows simulated speeds, vehicle counts, and congestion across four Bulawayo road corridors. Java worker threads analyse each corridor concurrently, and the dashboard compares parallel and sequential processing times.',
     stack: ['Java', 'Java HttpServer', 'HTML', 'CSS', 'JavaScript'],
-    github: `${personalInfo.contact.github}/BSTMS`,
+    demo: 'https://bstms-bulawayo.onrender.com/',
   },
   {
     id: 'logistics',
@@ -60,7 +60,7 @@ export const projectsData = [
     status: 'Academic decision support system',
     description: 'This tool compares delivery sequences to help managers reduce distance and fuel costs. It models a single vehicle returning to its depot as a travelling salesperson problem and uses known road distances, fuel consumption, and fuel prices to support decisions under certainty.',
     stack: ['Python', 'Flask', 'Google OR-Tools', 'SQLite', 'JavaScript'],
-    github: `${personalInfo.contact.github}/logistics-route-optimisation`,
+    demo: 'https://logistics-route-dss.onrender.com/',
   },
   {
     id: 'raindrop',
@@ -70,6 +70,7 @@ export const projectsData = [
     description: 'A responsive company website that presents services and projects and captures enquiries. Flask renders the dynamic pages, and SQLite stores project records and validated contact submissions.',
     stack: ['Python', 'Flask', 'SQLite', 'HTML', 'CSS', 'JavaScript'],
     github: `${personalInfo.contact.github}/raindrop-technologies`,
+    demo: 'https://mapengblessed5002.pythonanywhere.com/',
   },
 ];
 
